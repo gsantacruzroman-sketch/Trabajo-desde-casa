@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gary Santa Cruz Román | Portafolio Profesional</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f6f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1f2937;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    h2 {
+      color: #1f2937;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1f2937;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Gary Santa Cruz Román</h1>
+  <p>Supervisor de Ventas | Atención al Cliente | Gestión Comercial | Trabajo Remoto</p>
+  <p>Santa Cruz, Bolivia</p>
+</header>
+
+<section>
+  <h2>👤 Sobre mí</h2>
+  <p>
+    Profesional con más de 13 años de experiencia en ventas, atención al cliente,
+    supervisión de equipos y gestión comercial en sectores inmobiliario,
+    gastronomía y servicios. Destaco por mi facilidad de palabra, liderazgo,
+    fidelización de clientes y cumplimiento de metas.
+    Busco oportunidades remotas donde pueda aportar estrategias de ventas,
+    organización de equipos y crecimiento comercial.
+  </p>
+</section>
+
+<section>
+  <h2>💼 Experiencia Destacada</h2>
+
+  <div class="card">
+    <h3>Supervisor de Ventas – Casamia SRL</h3>
+    <p>2019 | Equipo a cargo: 15 personas</p>
+    <ul>
+      <li>Coordinación de fuerza de ventas</li>
+      <li>Seguimiento de metas comerciales</li>
+      <li>Capacitación de personal</li>
+      <li>Estrategias de cierre y captación de clientes</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Supervisor de Ventas – Credicasas Lafuente / Pahuichi</h3>
+    <p>2015 – 2017 | Equipo a cargo: 12 personas</p>
+    <ul>
+      <li>Supervisión diaria de asesores</li>
+      <li>Fidelización y retención de clientes</li>
+      <li>Gestión de ventas inmobiliarias</li>
+      <li>Logro constante de objetivos mensuales</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Emprendedor – Negocios Propios</h3>
+    <p>Heladería/Cafetería y fabricación de muebles</p>
+    <ul>
+      <li>Administración completa del negocio</li>
+      <li>Manejo de personal (hasta 6 colaboradores)</li>
+      <li>Atención directa al cliente</li>
+      <li>Control financiero y operativo</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>🧠 Habilidades</h2>
+  <ul>
+    <li>Fidelización y retención de clientes (Avanzado)</li>
+    <li>Cierre de ventas y negociación</li>
+    <li>Liderazgo de equipos comerciales</li>
+    <li>Atención al cliente</li>
+    <li>Comunicación efectiva y oratoria</li>
+    <li>Aprendizaje rápido</li>
+    <li>Trabajo remoto y autónomo</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🎓 Formación</h2>
+  <ul>
+    <li>Licenciatura en Relaciones Industriales – UAGRM (2022–2024)</li>
+    <li>Técnico Perito en Ventas – UAGRM</li>
+    <li>Licenciatura en Relaciones Internacionales – UDABOL</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🌎 Idiomas</h2>
+  <p>Inglés: Nivel oral medio | Escrito básico</p>
+</section>
+
+<section>
+  <h2>📩 Contacto</h2>
+  <p>
+    📞 79038820<br>
+    ✉️ gsantacruzroman@gmail.com<br>
+    📍 Santa Cruz de la Sierra, Bolivia<br>
+    Disponibilidad para trabajo remoto y consultoría
+  </p>
+</section>
+
+<footer>
+  © 2026 Gary Santa Cruz Román – Portafolio Profesional
+</footer>
+
+</body>
+</html>
